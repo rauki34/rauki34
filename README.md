@@ -1,11 +1,7 @@
-## Hi there,I'm rauki34 here 👋
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hello%20I'm%20rauki34&fontSize=40" width="100%"/>
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&width=480&lines=Python backend developer;love in opensource;Coding" />
-</p>
+## Hi, I'm rauki34  👋
+- ✨ I'm an application/web backend and AI developer with Python/Java/C/C++, looking for relevant internship now
+- 🌱 I’m currently learning AI and Agent development
+- 🔭 I’m currently studing at CityU
 
 ## 🎯 Tech Stack
 
@@ -15,9 +11,8 @@
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 
 ## 📫 Contract me
-<a href="mailto:3106587650@qq.com">
-  <img src="https://img.shields.io/badge/QQ邮箱-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" />
-</a>
+
+#### Mail: [3106587650@qq.com](mailto:3106587650@qq.com)
 
 <!--
 **rauki34/rauki34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
