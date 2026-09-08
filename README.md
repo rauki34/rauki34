@@ -11,7 +11,7 @@
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 
 ## 📫 Contract me
-
+😄 Please feel free to communicate with me
 #### Mail: [3106587650@qq.com](mailto:3106587650@qq.com)
 
 <!--
