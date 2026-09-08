@@ -4,17 +4,17 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&width=480&lines=Python后端开发;热爱开源;持续写代码中" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&width=480&lines=Python backend developer;love in opensource;Coding" />
 </p>
 
-## 🎯 技术栈
+## 🎯 Tec-Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)&nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 
-## 📫 联系方式
+## 📫 Contract me
 <a href="mailto:3106587650@qq.com">
   <img src="https://img.shields.io/badge/QQ邮箱-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" />
 </a>
