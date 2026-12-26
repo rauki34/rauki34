@@ -1,7 +1,7 @@
 ## Hi, I'm rauki34  👋
 - ✨ I'm an application/web backend and AI developer with Python/Java/C/C++, looking for relevant internship now
 - 🌱 I’m currently learning AI and Agent development
-- 🔭 I’m currently studing at CityU
+- 🔭 I’m currently studying at CityU
 
 ## 🎯 Tech Stack
 
